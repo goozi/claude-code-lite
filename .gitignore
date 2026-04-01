@@ -1,0 +1,7 @@
+node_modules/
+.claude-code-lite/
+app/main.js
+app/main.js.map
+dist/
+*.tgz
+.DS_Store
